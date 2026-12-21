@@ -1,0 +1,6 @@
+{
+  "name": "Bharavahanam",
+  "description": "Aapka Saaman, Hamari Zimmedari - Simple local goods transport and home shifting with 3-step booking, voice and photo price estimate, driver app, and admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

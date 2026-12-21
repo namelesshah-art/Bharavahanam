@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Bharavahanam</string>
+    <string name="app_tagline">Aapka Saaman, Hamari Zimmedari</string>
+    <string name="home_greeting">Namaste \uD83D\uDE4F, Kahan Saaman Bhejna Hai?</string>
+    <string name="home_btn_shift">GHAR SHIFT KARNA HAI</string>
+    <string name="home_btn_shift_sub">1 BHK, 2 BHK, 3 BHK • Safe Shifting</string>
+    <string name="home_btn_saaman">SAAMAN BHEJNA HAI</string>
+    <string name="home_btn_saaman_sub">Auto, Tata Ace, Pickup, Tempo, Truck</string>
+    <string name="home_btn_bike">BIKE BHEJNI HAI</string>
+    <string name="home_btn_bike_sub">Parcel &amp; Two-Wheeler • Rs 49 se</string>
+    <string name="home_btn_call">CALL KARKE BOOK KARO</string>
+    <string name="home_btn_call_sub">Direct Helpline • Seedhi Baat</string>
+    <string name="nav_home">Ghar</string>
+    <string name="nav_vehicles">Gaadi</string>
+    <string name="nav_driver">Driver</string>
+    <string name="nav_admin">Admin</string>
+    <string name="btn_voice_booking">Bol Kar Book Karein</string>
+    <string name="btn_photo_price">Photo Bhejo, Price Pucho</string>
+    <string name="btn_see_price">PRICE DEKHO</string>
+    <string name="btn_book_whatsapp">WHATSAPP PAR BOOK KARO</string>
+    <string name="btn_call_now">CALL KARO</string>
+    <string name="btn_yes">HAAN</string>
+    <string name="btn_no">NAHI</string>
+    <string name="btn_job_done">KAAM HO GAYA</string>
+    <string name="otp_title">Apna Mobile Number Daalo</string>
+    <string name="otp_subtitle">Koi Password Nahi • Sirf OTP Se Login</string>
+</resources>
